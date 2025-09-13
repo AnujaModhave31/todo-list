@@ -1,0 +1,72 @@
+.app {
+  text-align: center;
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+  margin-left: 80px;
+  padding-left: 350px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 220px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 3px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+li {
+  margin: 10px 0;
+  padding: 12px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+  cursor: pointer;
+}
+
+span {
+  cursor: pointer;
+}
+
+.filters {
+  margin: 15px 0;
+}
+
+.filters button {
+  background-color: #777;
+}
+
+.filters button.active {
+  background-color: #4caf50;
+}
+
